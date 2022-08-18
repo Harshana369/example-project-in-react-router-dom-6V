@@ -1,13 +1,11 @@
 import { Outlet } from "react-router-dom";
-import Navbar from "../components/Navbar";
-const SharedLayout = () => {
+import StyledNavbar from "../components/StyledNavbar";
+const Home = () => {
   return (
     <>
-      <Navbar />
-      <section className="section">
-        <Outlet />
-      </section>
+      <StyledNavbar />
+      <Outlet />
     </>
   );
 };
-export default SharedLayout;
+export default Home;
